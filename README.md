@@ -11,6 +11,7 @@ Vous trouverez ici le support de cours, les exercices de la session et les resso
 | Ressource | Accès |
 | --- | --- |
 | Support de cours BMW | [Ouvrir le PDF](IAY_BMW.pdf) |
+| Podcast NotebookLM : du code déterministe à l’IA probabiliste (16 min 33 s) | [Télécharger l’audio](https://raw.githubusercontent.com/RMoulla/IAY_BMW/main/Du_code_deterministe_a_l_IA_probabiliste.m4a) |
 | Infographie : les principaux concepts des LLM | [Ouvrir le PDF](principaux_concepts_des_llm.pdf) |
 | TP Prompting : rédaction, extraction et analyse de données | [Lire les exercices](TP_Prompting.ipynb) · [Ouvrir dans Colab](https://colab.research.google.com/github/RMoulla/IAY_BMW/blob/main/TP_Prompting.ipynb) |
 | Données clients : churn | [customer_churn.csv](customer_churn.csv) |
